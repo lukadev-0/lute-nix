@@ -11,17 +11,17 @@
   perl,
   git,
   pkg-config,
-  tuneHash ? "sha256-cGx4c02iOs0ccAmtl1spbkp57HDmVAP/PYC8gHVdasU=",
+  tuneHash ? "sha256-Gab54ULKajWa0glK29fuPe0CkSYkOvtG63Q0Vm3JO6Y=",
 }:
 let
   baseAttrs = finalAttrs: {
-    version = "1.0.1-nightly.20260701";
+    version = "1.0.1-nightly.20261202";
 
     src = fetchFromGitHub {
       owner = "luau-lang";
       repo = "lute";
       tag = "v${finalAttrs.version}";
-      hash = "sha256-X7NJtzOdPWQazqirL5zD5Ua0wnuADySHRFsAxGSTWxk=";
+      hash = "sha256-2tJhETkUpGDZTgDx7nMspUZprjndwr1f2Prw7NM++zE=";
     };
 
     tune =
